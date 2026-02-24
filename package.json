@@ -1,0 +1,24 @@
+{
+  "name": "kimchi-premium-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "npx wrangler dev --test-scheduled"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@x402/core": "^2.4.0",
+    "@x402/hono": "^2.4.0",
+    "@x402/svm": "^2.4.0",
+    "hono": "^4.12.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260303.0",
+    "wrangler": "^4.68.0"
+  }
+}

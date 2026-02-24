@@ -1,0 +1,8 @@
+name = "kimchi-premium-api"
+main = "src/index.ts"
+compatibility_date = "2026-02-24"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Solana wallet address for receiving payments (set after wallet creation)
+RECIPIENT_ADDRESS = "Fud6r47Ld26eZhfwNFnA5PjkUAEnJvKHp6wrUbmfwLqj"
